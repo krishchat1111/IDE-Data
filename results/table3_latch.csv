@@ -1,0 +1,5 @@
+structure	chain	state	r668_309_A	r668_309_atoms	r668_381_A	r668_381_atoms	r668_311_A	r668_311_atoms	ca_ca_309_A	ca_ca_381_A	acids_within_4A	acids_within_6A	r668_b_factor	chain_median_b_factor
+6B3Q	A	pC	5.56	NH1-OD1	8.84	NE-OE2	4.53	CZ-CZ	6.88	10.74	none	E664 (4.3); D378 (5.2); D309 (5.6)	72.46	87.28
+6B3Q	B	pC	4.85	NE-OD2	9.99	NH1-OE1	4.75	CZ-CZ	6.95	10.7	D378 (3.5)	D378 (3.5); E664 (4.6); D309 (4.8)	84.73	103.63
+6BF8	A	pO	4.46	NH1-OD1	8.2	NE-OE2	5.6	CZ-CZ	8.38	13.46	none	E664 (4.4); D309 (4.5); D378 (5.0)	277.0	203.48
+6BF8	B	O	17.99	NH1-OD2	13.51	NH1-OE1	18.19	CZ-CZ	25.34	20.52	none	E664 (4.4)
