@@ -118,4 +118,4 @@ python -m pytest                   # tests
 
 ## Acknowledgments
 
-Claude Code coauthored this repository, following my guided plan and functions.
+I designed the analysis and specified each function; Claude Code helped write and test the code.
