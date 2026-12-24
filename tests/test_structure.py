@@ -2,7 +2,7 @@
 
 import pytest
 
-from src.inspect_structure import find_gaps
+from src.structure import find_gaps
 
 
 @pytest.mark.parametrize(

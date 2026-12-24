@@ -10,7 +10,7 @@ from Bio.PDB import MMCIFParser
 from src.domains import DOMAINS
 from src.download import DATA_DIR, PDB_IDS, PROJECT_ROOT
 from src.geometry import dihedral_deg
-from src.inspect_structure import modeled_residues, molecule_names
+from src.structure import modeled_residues, molecule_names
 
 RESULTS_DIR = PROJECT_ROOT / "results"
 IDE_NAME = "Insulin-degrading enzyme"

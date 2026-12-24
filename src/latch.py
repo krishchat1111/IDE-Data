@@ -1,4 +1,4 @@
-"""R668 touches D309 or E381 in the static models
+"""Table 3: does R668 touch D309 or E381 in the static models?
 
 Mancl et al. 2026 see these contacts in simulations (Fig. 4C) but report that they are
 absent from the cryo-EM and crystal structures. This checks that claim in every IDE chain.
@@ -11,7 +11,7 @@ from Bio.PDB import NeighborSearch
 from src.domain_coordinates import RESULTS_DIR, STATES, load_ide_chains
 from src.download import PROJECT_ROOT
 from src.geometry import min_distance
-from src.inspect_structure import ARG_NITROGENS
+from src.structure import ARG_NITROGENS
 
 # The oxygens that carry the negative charge, and the one-letter code for each residue.
 ACID_OXYGENS = {"ASP": ("OD1", "OD2"), "GLU": ("OE1", "OE2")}

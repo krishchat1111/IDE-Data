@@ -89,14 +89,14 @@ In 6B3Q chain B, R668 is 3.5 Å from D378, which is also in D2. The same pair is
 Developed with Python 3.15.2.
 
 ```bash
-git clone https://github.com/krishchat1111/ide-dynamics.git
-cd ide-dynamics
+git clone https://github.com/krishchat1111/IDE-Data.git
+cd IDE-Data
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
 python -m src.download             # fetch both structures from RCSB
-python -m src.inspect_structure    # print each chain's residues and gaps
+python -m src.structure            # print each chain's residues and gaps
 python -m src.domain_coordinates   # Table 1
 python -m src.rigid_body           # Table 2
 python -m src.plot_displacement    # Figure 1
